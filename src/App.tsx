@@ -300,9 +300,6 @@ export default function App() {
       {/* Footer */}
       <footer className="py-20 px-6 border-t border-white/5 mt-20">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-          <div className="text-2xl font-bold tracking-tighter">
-            SAI <span className="text-white">SATHWIK</span>
-          </div>
           <div className="flex gap-8 text-sm text-white/40">
             <a href={RESUME_DATA.socials.email} className="hover:text-white transition-colors">Email</a>
             <a href={RESUME_DATA.socials.github} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a>
